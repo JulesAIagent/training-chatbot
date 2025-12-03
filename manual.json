@@ -1,0 +1,102 @@
+[
+    {
+        "question": "How do I sign up for the Supercomputing Academy?",
+        "answer": "Please send an email to training-news(at)hlrs.de."
+    },
+    {
+        "question": "I want to refund a course I registered for. What is the refund policy?",
+        "answer": "Yes, refunds are possible.\n\nHLRS cancellation policy:\n\nIf you withdraw from an event more than two weeks before the event, you will not be charged.\n\nFor a later withdrawal, up to one week prior to the event, we will charge 60% of the participation fee.\n\nFor withdrawals less than one week prior, but no later than 11:00 a.m. on the working day (Mon–Fri) before the course starts, we will charge 80% of the participation fee.\n\nFor a withdrawal later than that, we will charge 100% of the participation fee.\n\nHLRS reserves the right to exclude participants who do not attend a course without prior excuse from HLRS courses for a period of one year.\n\nFor more details, please refer to:\nhttps://regi.hlrs.de/SCA-COMMON/registration/dataProtection.jsp"
+    },
+    {
+        "question": "Can I get a certificate after completing the course?",
+        "answer": "Of course. The High-Performance Computing Center Stuttgart (HLRS) issues:\n\na confirmation of participation if you have attended all seminars and submitted at least 50% of the assignments, and\n\na course certificate if you have passed the exam at the end of the course."
+    },
+    {
+        "question": "What payment methods can I use?",
+        "answer": "We currently support bank transfers."
+    },
+    {
+        "question": "The course video keeps buffering or won't play.",
+        "answer": "We apologize for the inconvenience. Please try the following:\n\nClear your browser cache.\n\nTry a different browser (e.g. Chrome, Edge, etc.).\n\nIf the problem persists, please contact our technical support team immediately."
+    },
+    {
+        "question": "Where can I download course materials or source code?",
+        "answer": "You can download the relevant PDF materials and the full source code (ZIP file) in the “Course Introduction” section (the first chapter of each course) and at the bottom of each chapter."
+    },
+    {
+        "question": "What if I have questions while practicing coding?",
+        "answer": "Please use the “Forum” section at the bottom of each lecture on ILIAS. Our instructors (who are active developers) and teaching assistants will typically answer within 24 hours. You can also discuss and share knowledge with fellow students there."
+    },
+    {
+        "question": "I have no prior knowledge. I don’t know which course to take first.",
+        "answer": "If you are completely new to programming, we recommend following our “Find the Right Course for You” roadmap. As a general path, we suggest starting with a Python basic syntax course, then moving on to web development and data analysis."
+    },
+    {
+        "question": "Can I take courses on the mobile app?",
+        "answer": "Yes. We provide an official mobile app for both iOS and Android. Through the app, you can conveniently watch videos, view Q&A, and manage your course progress and duration."
+    },
+    {
+        "question": "How can I cancel or withdraw from a training course?",
+        "answer": "If you wish to cancel your registration, please check the withdrawal/cancellation policy first and then send an email with your request to training@hlrs.de.\nPlease note that late cancellations may incur cancellation fees, depending on the timing of your withdrawal."
+    },
+    {
+        "question": "Do I need to bring my own laptop for the hands-on sessions?",
+        "answer": "No, you usually do not need to bring your own laptop. Pre-configured training laptops are provided for the hands-on sessions.\nHowever, you may bring your own device or a USB stick if you want to view slides comfortably or save your results for later use."
+    },
+    {
+        "question": "How do I submit the User Admission Form?",
+        "answer": "You will receive a pre-filled User Admission Form. Please:\n\nCheck the form and fill in any missing information.\n\nTick/confirm the required items.\n\nSign the form.\n\nBring the signed form together with a photo ID (passport, national ID card, etc.) and submit it on the first day of the course."
+    },
+    {
+        "question": "Do I really need to inform you if my participation in the social event changes?",
+        "answer": "Yes, please. Social events (e.g. guided city tour with a later visit to a brewery) usually require table and venue reservations.\nIf your attendance status changes (you join or cancel), let the organizers know as early as possible so that bookings can be adjusted."
+    },
+    {
+        "question": "Can I use the training cluster for restricted research purposes (e.g. military or nuclear technology)?",
+        "answer": "No. The training resources must not be used for research related to:\n\nMilitary purposes\n\nCivil rocket technology\n\nCivil nuclear technology\n\nIf you have accidentally selected such a purpose in any registration form, please contact the organizers immediately to clarify your actual research purpose."
+    },
+    {
+        "question": "How do I find the training location?",
+        "answer": "You can find directions and campus maps on the HLRS website (“How to find us” / travel directions section).\nPlease note that due to construction work, public transport lines or entrances may have changed. Always:\n\nCheck the current route and connections in advance.\n\nFollow the instructions for the updated entrance to the HLRS building or training venue."
+    },
+    {
+        "question": "How is course feedback collected?",
+        "answer": "At the end of the course, participants are usually invited to fill out a satisfaction/feedback survey. This is optional, but highly appreciated.\n\nThe collected feedback is often anonymized (e.g. satisfaction scores, opinions on course length/content).\n\nOrganizers or project partners may receive aggregated, anonymized statistics or may use an admin view to monitor participation and progress in a non-personal way."
+    },
+    {
+        "question": "Can you help with documents for external funding (e.g. Erasmus+)?",
+        "answer": "Yes. Upon request, the organizers can prepare and sign documents required for external funding programs, such as a Mobility Agreement or similar forms.\nIf you need this, please contact the training team well in advance and provide the necessary templates or instructions."
+    },
+    {
+        "question": "How can I unsubscribe from a training mailing list?",
+        "answer": "To unsubscribe, please follow the instructions at the bottom of the email you received. Usually, you either:\n\nVisit the mailing list management page (for example: https://mailman.zih.tu-dresden.de/groups/listinfo/hpc-training), or\n\nSend an email to the unsubscribe address specified in the message.\n\nIn many cases, HLRS cannot unsubscribe you directly, because the list is managed by a partner institution."
+    },
+    {
+        "question": "How do I access the training cluster for hands-on sessions?",
+        "answer": "For hands-on exercises, you will receive an SSH private key by email.\n\nYou then use this key with an SSH client to connect remotely to the login node (e.g. training.hlrs.de).\nThe exact hostname and instructions are provided in the course information email."
+    },
+    {
+        "question": "What security steps are required for SSH connections?",
+        "answer": "On Linux/macOS (and similarly on other systems), you must set restrictive file permissions on your SSH key. For example:\n\nchmod 600 ~/.ssh/<key-filename>\n\n\nThis ensures that only you (the owner) can read or write the key file, which is required by SSH for security reasons."
+    },
+    {
+        "question": "What are the different course/learning formats and what do they mean?",
+        "answer": "Typical formats include:\n\nONLINE – Live online sessions via video conferencing.\n\nON-SITE – In-person attendance in a physical classroom at HLRS or a partner site.\n\nHYBRID – You can attend either on-site or online via live stream.\n\nFLEXIBLE – A mix of self-paced learning (videos, reading, exercises) plus live seminars (e.g. Q&A, discussion sessions)."
+    },
+    {
+        "question": "In a multi-day course (e.g. Multi-GPU Deep Learning), can I attend only certain days?",
+        "answer": "In principle, yes. For example, you could skip the first day (e.g. distributed computing basics) and only attend the main deep-learning days.\n\nHowever, please note:\n\nThe content builds on previous days, so missing the background may make the learning curve very steep.\n\nIt’s recommended to discuss this with the organizers if you plan to skip important introductory sessions."
+    },
+    {
+        "question": "Besides the User Admission Form, are there other prerequisites for hands-on sessions?",
+        "answer": "Yes, for some courses that use specific cloud platforms such as the AMD Accelerator Cloud (AAC), you may need to:\n\nGenerate an SSH key pair on your system.\n\nFill in the attached Excel template with your details and your public key.\n\nSend this file by email to the AAC administrator/contact specified in the instructions.\n\nOnly after this step will your cloud access be activated."
+    },
+    {
+        "question": "Can I request an invitation letter for visa purposes?",
+        "answer": "Yes. Once you have been accepted as a participant in the course, you can contact the responsible organizer (e.g. the named contact person such as Lucas Jordan) and request an invitation letter for your visa application.\nPlease make sure to provide all necessary information (full name, passport details, intended travel period, etc.)."
+    },
+    {
+        "question": "Are there any rules about drinks and food in the course room?",
+        "answer": "Yes. To protect laptops, cables, and floor installations, only bottles with a tightly closing lid are allowed inside the course room.\n\nAllowed: Bottles that can be securely closed.\n\nNot allowed: Open bottles, cups, or mugs with uncovered liquids.\n\nFood rules may depend on the specific room or venue; please follow the instructions given by the organizers."
+    }
+]
